@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
 proxy-groups:
 - name: PROXIES
   type: select
