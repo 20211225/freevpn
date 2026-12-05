@@ -33,7 +33,7 @@ proxies:
   port: 23545
   udp: true
   type: vless
-  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
+  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -42,14 +42,6 @@ proxies:
   servername: fi-1.udpstream.shop
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  server: 94.182.145.114
-  port: 5390
-  udp: true
-  type: vmess
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-  alterId: 0
-  cipher: auto
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
   server: 77.83.247.149
   port: 443
   udp: true
@@ -61,7 +53,7 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -71,7 +63,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
   - 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -81,6 +72,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
   - 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 rules:
 - MATCH,PROXIES
