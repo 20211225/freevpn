@@ -5,18 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 109.238.94.140
-  port: 8443
+  server: 31.57.26.96
+  port: 443
   udp: true
   type: vless
-  uuid: 4fa0ca1b-0742-419d-8fd2-3f698e06b206
-  flow: xtls-rprx-vision
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   tls: true
-  reality-opts:
-    public-key: YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY
-    short-id: 05f4f85fdc6c1379
-  servername: w-mebel.pro
-  client-fingerprint: firefox
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
