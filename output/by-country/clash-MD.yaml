@@ -4,32 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 172.67.146.30
+- name: 🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe
+  server: 89.35.14.41
   port: 443
   udp: true
   type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
   tls: true
-  servername: 3.66-02.kdns.fr
+  servername: feeds-k8uw.sagereef.org
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /75ORQgNr6jZIslIsSj
-    headers:
-      Host: 3.66-02.kdns.fr
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - xiaohe
+  - 🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - xiaohe
+  - 🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe
 rules:
 - MATCH,PROXIES
