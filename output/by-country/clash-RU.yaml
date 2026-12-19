@@ -16,8 +16,15 @@ proxies:
     public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
     short-id: a0965d38b04e
   servername: www.netlify.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 82.24.145.129
   port: 443
   udp: true
@@ -30,20 +37,6 @@ proxies:
     short-id: 44c5c40fa91e2b97
   servername: bcd707t.es21.yarrowly.pics
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 78.159.246.83
-  port: 445
-  udp: true
-  type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select

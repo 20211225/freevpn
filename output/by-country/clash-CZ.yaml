@@ -32,18 +32,16 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇨🇿 捷克 (Czech) 04 - xiaohe
-  server: 95.182.87.188
-  port: 8443
+  server: 91.146.124.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: d639b803-3748-4883-824f-a9816fa082db
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: okbRy4yKxfETTJy2lbf2XWZOd7pT0a68D2IpgdpbOSU
-    short-id: 9c6e9c8b
-  servername: learn.microsoft.com
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
