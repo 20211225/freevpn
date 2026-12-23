@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
-  server: 87.82.61.106
-  port: 52014
+  server: 87.82.61.108
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   server: 123.31.38.177
   port: 19999
@@ -32,14 +26,6 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
-  server: ot.digistoretg.ir
-  port: 8989
-  udp: true
-  type: vmess
-  uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9
-  alterId: 0
-  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,7 +34,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,6 +42,5 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) - xiaohe
 rules:
 - MATCH,PROXIES
