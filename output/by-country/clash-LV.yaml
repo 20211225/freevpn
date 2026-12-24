@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
-  server: 87.82.206.16
+  server: 87.82.206.7
   port: 52014
   udp: true
   type: vless
@@ -25,7 +25,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
-  server: 87.82.206.6
+  server: 87.82.206.15
   port: 11371
   udp: true
   type: vmess
@@ -36,7 +36,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  server: 87.82.206.15
+  server: 87.82.206.6
   port: 11371
   udp: true
   type: vmess
